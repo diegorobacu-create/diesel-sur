@@ -117,7 +117,7 @@ input::placeholder,textarea::placeholder{color:#59606b}
 .news-carousel.is-enhanced .news-track{transition:height .32s ease-in-out}
 @media(prefers-reduced-motion:reduce){.news-carousel.is-enhanced .news-track{transition:none}}
 .news-slide figcaption{background:#f5f6f8;color:var(--text);font-weight:700;font-size:14px;padding:11px 18px;text-align:center;line-height:1.5}
-.news-controls{display:flex;justify-content:center;align-items:center;gap:14px;padding:12px 16px;flex-wrap:wrap;min-height:66px}
+.news-controls{display:flex;justify-content:center;align-items:center;gap:14px;padding:4px 16px;flex-wrap:wrap;min-height:44px}
 .news-controls[hidden]{display:none}
 .news-step,.news-pause{min-width:44px;min-height:44px;border:1px solid var(--line);background:#fff;color:var(--red);border-radius:6px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
 .news-step:hover,.news-pause:hover{background:#fcebed;border-color:var(--red)}
@@ -130,7 +130,7 @@ input::placeholder,textarea::placeholder{color:#59606b}
 .news-pause{margin-left:8px;padding:8px 12px;font-size:12px}
 .news-note{text-align:center;font-size:12px;color:var(--muted);padding:3px 16px 15px}
 @media(max-width:900px){.news{padding-block:48px}}
-@media(max-width:650px){.news{padding-block:42px}.news-heading{margin-bottom:18px;display:block}.news-heading p{margin-top:8px}.news-controls{gap:7px;padding:10px 8px}.news-index{gap:5px}.news-dot{width:20px;height:44px}.news-pause{margin-left:2px;padding-inline:9px}.news-note{font-size:11px}.news-step{min-width:44px}}
+@media(max-width:650px){.news{padding-block:42px}.news-heading{margin-bottom:18px;display:block}.news-heading p{margin-top:8px}.news-controls{gap:7px;padding:2px 8px}.news-index{gap:5px}.news-dot{width:20px;height:44px}.news-pause{margin-left:2px;padding-inline:9px}.news-note{font-size:11px}.news-step{min-width:44px}}
 
 .news-heading,.news-carousel{max-width:500px;margin-inline:auto}
 
@@ -149,3 +149,13 @@ input::placeholder,textarea::placeholder{color:#59606b}
 /* Un toque corto amplía; mantener el dedo no dispara el menú nativo de imágenes. */
 .news-track,.news-picture,.news-picture img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
 .news-picture img{touch-action:pan-x pan-y}
+
+/* La navegación manual aparece únicamente cerca del borde de la gráfica. */
+.news-stage{position:relative}
+.news-edge{position:absolute;display:none;z-index:2;top:0;bottom:44px;width:16%;min-width:44px;max-width:80px;height:auto;border:0;border-radius:0;background:transparent;padding:0;color:#fff;justify-content:center;align-items:center;opacity:1;touch-action:manipulation}
+.news-edge-prev{left:0}.news-edge-next{right:0}
+.news-edge .icon{width:40px;height:40px;padding:9px;background:rgba(18,20,24,.48);border:1px solid rgba(255,255,255,.45);border-radius:50%;opacity:0;transition:opacity .18s ease;filter:drop-shadow(0 1px 3px rgba(0,0,0,.25))}
+.news-edge:hover,.news-edge:focus-visible{background:transparent;border:0}
+.news-edge:hover .icon,.news-edge:focus-visible .icon{opacity:1}
+@media(hover:hover) and (pointer:fine){.news-carousel.is-enhanced .news-edge{display:flex}}
+@media(prefers-reduced-motion:reduce){.news-edge .icon{transition:none}}
