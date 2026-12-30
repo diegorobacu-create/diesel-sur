@@ -143,3 +143,7 @@ input::placeholder,textarea::placeholder{color:#59606b}
 .news-track.is-moving{scroll-snap-type:none;scroll-behavior:auto}
 .news-slide[aria-hidden="true"]{pointer-events:none}
 @media(max-width:650px){.news-keyboard-only:focus-visible{top:auto;bottom:100%;right:5px;transform:none}}
+
+/* Un toque corto amplía; mantener el dedo no dispara el menú nativo de imágenes. */
+.news-track,.news-picture,.news-picture img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
+.news-picture img{touch-action:pan-x pan-y}

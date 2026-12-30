@@ -100,15 +100,48 @@
       event.preventDefault();navigate(current+(event.key==='ArrowRight'?1:-1),true);
     }
   });
-  function hold(){touching=true;clearTimer();clearTimeout(settle);cancelMotion();}
-  function release(){if(touching){touching=false;refresh();}}
-  // Touch events remain active during a native swipe; pointercancel must not resume it early.
+  // Mantener el dedo pausa sin activar el menú nativo ni abrir la foto al terminar.
+  let touchStarted=0,touchPoint=null,touchMoved=false,suppressClickUntil=0,lastTouchUntil=0;
+  const coarse=window.matchMedia('(hover: none) and (pointer: coarse)');
+  function hold(event){
+    touching=true;touchStarted=Date.now();touchMoved=false;
+    const point=event.touches?event.touches[0]:event;
+    touchPoint=point?{x:point.clientX,y:point.clientY}:null;
+    lastTouchUntil=Date.now()+1500;
+    clearTimer();clearTimeout(settle);cancelMotion();
+  }
+  function noteMove(event){
+    if(!touchPoint||!touching)return;
+    const point=event.touches?event.touches[0]:event;
+    if(point&&Math.hypot(point.clientX-touchPoint.x,point.clientY-touchPoint.y)>12)touchMoved=true;
+  }
+  function release(cancelled=false){
+    if(!touching)return;
+    const heldFor=Date.now()-touchStarted;
+    if(cancelled||touchMoved||heldFor>=350)suppressClickUntil=Date.now()+900;
+    touching=false;touchPoint=null;lastTouchUntil=Date.now()+1200;refresh();
+  }
   track.addEventListener('touchstart',hold,{passive:true});
+  track.addEventListener('touchmove',noteMove,{passive:true});
   window.addEventListener('touchend',event=>{if(!event.touches.length)release();},{passive:true});
-  window.addEventListener('touchcancel',release,{passive:true});
-  track.addEventListener('pointerdown',event=>{if(event.pointerType==='pen')hold();},{passive:true});
+  window.addEventListener('touchcancel',()=>release(true),{passive:true});
+  track.addEventListener('pointerdown',event=>{if(event.pointerType==='pen')hold(event);},{passive:true});
+  track.addEventListener('pointermove',event=>{if(event.pointerType==='pen')noteMove(event);},{passive:true});
   window.addEventListener('pointerup',event=>{if(event.pointerType==='pen')release();},{passive:true});
-  window.addEventListener('pointercancel',event=>{if(event.pointerType==='pen')release();},{passive:true});
+  window.addEventListener('pointercancel',event=>{if(event.pointerType==='pen')release(true);},{passive:true});
+  // En Android el menú se abre por contextmenu; en iOS se evita además con -webkit-touch-callout.
+  track.addEventListener('contextmenu',event=>{
+    if(coarse.matches||touching||event.pointerType==='touch'||event.pointerType==='pen'||Date.now()<lastTouchUntil){
+      event.preventDefault();
+      suppressClickUntil=Date.now()+900;
+    }
+  });
+  track.addEventListener('click',event=>{
+    if((event.detail!==0||event.pointerType==='touch'||event.pointerType==='pen')&&Date.now()<suppressClickUntil){
+      event.preventDefault();event.stopPropagation();
+    }
+  },true);
+  track.addEventListener('dragstart',event=>event.preventDefault());
   track.addEventListener('scroll',()=>{
     if(moving)return;
     clearTimer();clearTimeout(settle);
