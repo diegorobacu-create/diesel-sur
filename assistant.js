@@ -267,7 +267,7 @@
     elements.resultBack.addEventListener('click', function () { returnToMenu('Volver al menú'); });
     elements.home.addEventListener('click', function () { returnToMenu('Otras opciones'); });
 
-    appendMessage('Hola, soy el asistente de Diesel Sur. Elegí cómo podemos ayudarte.', 'bot');
+    appendMessage('¡Hola! Soy Desel, el asistente de Diesel Sur. ¿En qué te ayudo?', 'bot');
     showMenu(false);
     elements.toggle.hidden = false;
     // WhatsApp directo permanece disponible junto al asistente guiado.

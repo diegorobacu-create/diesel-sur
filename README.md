@@ -50,3 +50,7 @@ El sitio ahora se organiza en presentación, servicios, cómo consultar y contac
 ## Galería de novedades
 
 La sección Novedades incorpora gráficas ilustrativas ya creadas para Diesel Sur. Las imágenes WebP de `assets/novedades/` se publican con su contenido completo y permiten abrir una vista grande. Para actualizar la galería, agregar o sustituir una figura `.news-slide` en index.html con archivo local optimizado y texto alternativo; el control de navegación detecta automáticamente el número de elementos. La reproducción automática se pausa al interactuar, salir de pantalla o activar movimiento reducido. Respeta la navegación y el footer existentes. No hay panel administrativo ni costos de hosting adicionales.
+
+## Desel
+
+El asistente guiado de Diesel Sur se llama Desel. Su mascota 3D original está en `assets/desel.webp` (fondo transparente). Conserva el formulario y las respuestas guiadas existentes; no emplea un servicio de IA de pago ni envía mensajes automáticamente.

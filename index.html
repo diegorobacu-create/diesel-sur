@@ -22,9 +22,9 @@
   </script>
   <link rel="preload" as="image" href="assets/inyeccion-diesel.webp">
   <link rel="stylesheet" href="styles.css?v=20261230-pro5">
-  <link rel="stylesheet" href="assistant.css?v=20261230-pro1">
+  <link rel="stylesheet" href="assistant.css?v=20261230-desel1">
   <script src="app.js?v=20261230-pro3" defer></script>
-  <script src="assistant.js?v=20261230-pro3" defer></script>
+  <script src="assistant.js?v=20261230-desel1" defer></script>
   <script src="novedades.js?v=20261230-pro5" defer></script>
 </head>
 <body>
@@ -108,7 +108,7 @@
         </div>
         <div class="inquiry-panel compact-inquiry">
           <h3>Consulta guiada</h3>
-          <p>Si preferís, prepará los datos en el asistente y revisá el mensaje antes de enviarlo por WhatsApp.</p>
+          <p>Si preferís, prepará tu mensaje con Desel, nuestro asistente, y revisalo antes de enviarlo por WhatsApp.</p>
           <a id="assistant-start" class="button button-red" href="https://wa.me/5493518036358" target="_blank" rel="noopener">Preparar mensaje <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
           <p class="privacy-note">La página no guarda tus datos. El envío se realiza únicamente si lo confirmás en WhatsApp.</p>
           <p class="quote-note">El presupuesto depende del diagnóstico y del trabajo a realizar.</p>
@@ -141,13 +141,13 @@
     <div class="container footer-bottom"><span>© <span id="year">2026</span> Diesel Sur · Imágenes ilustrativas</span><a href="#inicio">Volver arriba ↑</a></div>
   </footer>
   <a id="assistant-fallback" class="floating-whatsapp" href="https://wa.me/5493518036358" target="_blank" rel="noopener" aria-label="Consultar a Diesel Sur por WhatsApp"><svg class="icon"><use href="#chat"/></svg><span>WhatsApp</span></a>
-  <button id="assistant-toggle" class="assistant-toggle" type="button" title="Asistente de consultas" aria-haspopup="dialog" aria-controls="diesel-assistant" aria-expanded="false" hidden>
-    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11a8 8 0 0 1-8 8H7l-4 3V7a4 4 0 0 1 4-4h6a8 8 0 0 1 8 8Z"/><path d="M8 10h8M8 14h5"/></svg>
-    <span class="sr-only">Abrir asistente de consultas Diesel Sur</span>
+  <button id="assistant-toggle" class="assistant-toggle desel-toggle" type="button" title="Desel, asistente de consultas" aria-label="Abrir Desel, asistente de Diesel Sur" aria-haspopup="dialog" aria-controls="diesel-assistant" aria-expanded="false" hidden>
+    <img class="desel-mascot" src="assets/desel.webp" width="320" height="320" alt="" decoding="async">
+    <span class="desel-name" aria-hidden="true">Desel</span>
   </button>
   <dialog id="diesel-assistant" class="assistant" aria-labelledby="assistant-title" aria-describedby="assistant-description">
     <header class="assistant-header">
-      <div><img class="assistant-logo" src="assets/diesel-sur-logo.svg?v=vector1" width="1320" height="180" alt="Diesel Sur"><h2 id="assistant-title" tabindex="-1">¿En qué te ayudamos?</h2><p>Asistente automático</p></div>
+      <div class="desel-identity"><img class="desel-dialog-avatar" src="assets/desel.webp" width="320" height="320" alt=""><div><h2 id="assistant-title" tabindex="-1">Desel</h2><p>Asistente de Diesel Sur</p></div></div>
       <button id="assistant-close" class="assistant-close" type="button" aria-label="Cerrar asistente"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
     </header>
     <div id="assistant-body" class="assistant-body">

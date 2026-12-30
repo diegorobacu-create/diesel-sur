@@ -71,3 +71,15 @@ button.assistant-choice::after{content:'›';font-size:22px;line-height:1}
 .assistant-toggle>.icon{width:26px;height:26px}
 .assistant-toggle .sr-only{display:block}
 @media(max-width:650px){.assistant-toggle{right:155px;bottom:max(15px,env(safe-area-inset-bottom));width:50px;height:50px;min-height:50px;padding:0}}
+
+/* Identidad del asistente Desel: personaje 3D, sin recortar el círculo ni la llave. */
+.assistant-toggle.desel-toggle{width:90px;height:auto;min-height:76px;right:180px;bottom:max(18px,env(safe-area-inset-bottom));padding:0;display:flex;flex-direction:column;justify-content:flex-end;gap:0;border:0;border-radius:12px;background:transparent;box-shadow:none;color:#fff;line-height:1.15}
+.assistant-toggle.desel-toggle:hover{background:transparent;transform:translateY(-3px)}
+.desel-mascot{width:90px;height:90px;object-fit:contain;filter:drop-shadow(0 4px 6px #11151b45);pointer-events:none}
+.desel-name{display:block;position:relative;z-index:1;margin-top:-10px;border:1px solid #ffffff48;padding:4px 11px;border-radius:20px;background:var(--red);color:#fff;box-shadow:0 2px 8px #11151b30;font-size:12px;font-weight:800;letter-spacing:.02em}
+.desel-identity{display:flex;align-items:center;gap:13px}
+.desel-dialog-avatar{width:74px;height:74px;object-fit:contain;filter:drop-shadow(0 2px 3px #0005)}
+.assistant-header .desel-identity h2{font-size:25px;line-height:1.2}
+.assistant-header .desel-identity p{font-size:12px;color:#fff2ca;margin-top:5px}
+@media(max-width:650px){.assistant-toggle.desel-toggle{right:145px;bottom:max(14px,env(safe-area-inset-bottom));width:76px;min-height:68px}.desel-mascot{width:76px;height:76px}.desel-name{font-size:11px;padding:3px 9px;margin-top:-8px}.desel-dialog-avatar{width:62px;height:62px}.assistant-header .desel-identity h2{font-size:22px}.assistant-header .desel-identity p{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.assistant-toggle.desel-toggle:hover{transform:none}}
