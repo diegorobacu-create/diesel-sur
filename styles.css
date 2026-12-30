@@ -135,3 +135,11 @@ input::placeholder,textarea::placeholder{color:#59606b}
 /* Consultas conduce al formulario guiado, sin un bloque informativo duplicado. */
 #consulta{scroll-margin-top:125px}.contact-copy>.direct-note{margin-top:10px;max-width:430px;color:#d1d5db;font-size:13px;line-height:1.6}
 @media(max-width:650px){#consulta{scroll-margin-top:100px}}
+
+/* Carrusel sin botón de reproducción visible; control accesible al recorrer con teclado. */
+.news-controls{position:relative}
+.news-keyboard-only{position:absolute!important;width:1px;height:1px;min-width:0;min-height:0;margin:0!important;padding:0!important;clip:rect(0,0,0,0);overflow:hidden;white-space:nowrap;border:0}
+.news-keyboard-only:focus-visible{clip:auto;width:auto;height:44px;min-width:44px;padding:8px 12px!important;right:12px;top:50%;transform:translateY(-50%);background:#fff;border:1px solid var(--red);z-index:3}
+.news-track.is-moving{scroll-snap-type:none;scroll-behavior:auto}
+.news-slide[aria-hidden="true"]{pointer-events:none}
+@media(max-width:650px){.news-keyboard-only:focus-visible{top:auto;bottom:100%;right:5px;transform:none}}

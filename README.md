@@ -58,3 +58,7 @@ El asistente guiado de Diesel Sur se llama Desel. Su mascota 3D original está e
 ## Consultas funcionales
 
 Se quitó la guía en tres pasos del cuerpo de la página. El menú Consultas conduce a la tarjeta de consulta guiada de Desel. Los enlaces de WhatsApp directo abren un mensaje editable con modelo, año, motor opcional, síntoma y código de falla opcional; los enlaces de servicio mantienen su contexto. El usuario decide completar y enviar el mensaje desde WhatsApp. El formulario guiado y su vista previa se conservaron.
+
+## Movimiento del carrusel
+
+Cada gráfica permanece 3 segundos quieta y pasa a la siguiente en una transición de 680 ms con aceleración y frenado cúbicos. Las copias de extremos permiten el bucle continuo hacia adelante. El botón de reproducción no se muestra normalmente; se accede por teclado si se necesita pausar permanentemente. Se pausa al interactuar, quedar fuera de pantalla y con movimiento reducido. Las flechas y el desplazamiento táctil se mantienen.
