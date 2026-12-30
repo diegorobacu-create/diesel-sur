@@ -53,4 +53,4 @@ La sección Novedades incorpora gráficas ilustrativas ya creadas para Diesel Su
 
 ## Desel
 
-El asistente guiado de Diesel Sur se llama Desel. Su mascota 3D original está en `assets/desel.webp` (fondo transparente). Conserva el formulario y las respuestas guiadas existentes; no emplea un servicio de IA de pago ni envía mensajes automáticamente.
+El asistente guiado de Diesel Sur se llama Desel. Su mascota 3D original está en `assets/desel-caricatura.webp` (fondo transparente). Conserva el formulario y las respuestas guiadas existentes; no emplea un servicio de IA de pago ni envía mensajes automáticamente.
