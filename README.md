@@ -25,7 +25,7 @@ El logo se reconstruyó en curvas vectoriales a partir de la tarjeta proporciona
 
 ## Funcionamiento
 
-Navegación con anclas y menú móvil. Preguntas frecuentes con controles nativos details/summary. El formulario prepara un mensaje en WhatsApp; el visitante lo revisa y envía desde WhatsApp. El sitio no almacena las consultas ni simula envío a un servidor.
+Navegación con anclas y menú móvil. Las preguntas frecuentes se responden en el asistente guiado. El formulario del asistente prepara un mensaje en WhatsApp; el visitante lo revisa y envía desde WhatsApp. El sitio no almacena las consultas ni simula envío a un servidor.
 
 El botón «¿Te ayudamos?» abre un asistente guiado sin IA. Sus respuestas locales cubren servicios, ubicación con enlace directo a Maps, horarios y cómo consultar precios y turnos con el taller. Permite elegir un servicio, completar vehículo y consulta, revisar el mensaje y abrir WhatsApp para enviarlo. No reserva turnos ni envía mensajes automáticamente. Los datos quedan solo en memoria mientras la página está abierta; no utiliza cookies, almacenamiento local ni servicios de chat externos. El enlace flotante a WhatsApp permanece visible también cuando el asistente está disponible.
 
@@ -42,3 +42,7 @@ La atención guiada aprovecha las pautas de Nexo para pedir vehículo/modelo, a�
 ## Revisión 2026-12-30
 
 Se reforzó la ubicación y especialidad, el contacto directo junto al asistente, los horarios visibles, el contraste, el bloque de especialidades, los textos de referencia visibles de las imágenes, los metadatos de redes, el favicon, el sitemap y datos estructurados AutoRepair. El sitio no recopila los datos del formulario; se mantiene el flujo voluntario hacia WhatsApp. Falta incorporar fotos auténticas del taller cuando estén disponibles, y completar la verificación visual y de rendimiento en dispositivos reales.
+
+## Simplificación del recorrido
+
+El sitio ahora se organiza en presentación, servicios, cómo consultar y contacto. Se eliminaron la tarjeta institucional repetida, CTA intermedio, barra de contacto repetida y preguntas frecuentes que duplicaban la información. Se mantiene un único formulario guiado en el asistente, accesible desde el botón Preparar mensaje y desde su icono. Los enlaces de servicios siguen prellenando el mensaje específico; el contacto y las imágenes ilustrativas siguen identificados. No se envían mensajes ni se reservan turnos automáticamente.

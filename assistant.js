@@ -181,23 +181,39 @@
       handleChoice(control.dataset.assistantAction, control.dataset.assistantService);
     });
 
-    elements.toggle.addEventListener('click', function () {
-      if (elements.dialog.open) return;
+    const startLink = document.getElementById('assistant-start');
+    let previousOpener = elements.toggle;
+    function openAssistant(opener, prepareImmediately) {
+      if (elements.dialog.open) return true;
       try {
         elements.dialog.showModal();
+        previousOpener = opener;
         document.documentElement.classList.add('assistant-is-open');
         elements.toggle.setAttribute('aria-expanded', 'true');
-        focusElement(elements.title);
+        if (prepareImmediately) {
+          if (elements.form.hidden) handleChoice('prepare');
+          else focusElement(elements.service);
+        } else {
+          focusElement(elements.title);
+        }
+        return true;
       } catch (error) {
         document.documentElement.classList.remove('assistant-is-open');
         elements.toggle.setAttribute('aria-expanded', 'false');
+        if (elements.dialog.open) elements.dialog.close();
         elements.toggle.hidden = true;
-        if (fallback) {
-          fallback.hidden = false;
-          fallback.focus();
-        }
+        if (fallback) fallback.hidden = false;
+        return false;
       }
+    }
+    elements.toggle.addEventListener('click', function () {
+      if (!openAssistant(elements.toggle, false) && fallback) fallback.focus();
     });
+    if (startLink) {
+      startLink.addEventListener('click', function (event) {
+        if (openAssistant(startLink, true)) event.preventDefault();
+      });
+    }
 
     elements.close.addEventListener('click', function () {
       elements.dialog.close();
@@ -206,7 +222,7 @@
     elements.dialog.addEventListener('close', function () {
       document.documentElement.classList.remove('assistant-is-open');
       elements.toggle.setAttribute('aria-expanded', 'false');
-      if (!elements.toggle.hidden) elements.toggle.focus({ preventScroll: true });
+      if (previousOpener && !previousOpener.hidden) previousOpener.focus({ preventScroll: true });
     });
 
     elements.message.addEventListener('input', function () {
@@ -251,7 +267,7 @@
     elements.resultBack.addEventListener('click', function () { returnToMenu('Volver al menú'); });
     elements.home.addEventListener('click', function () { returnToMenu('Otras opciones'); });
 
-    appendMessage('Hola, soy el asistente de Diesel Sur. Puedo mostrarte información del taller y ayudarte a preparar una consulta por WhatsApp. Elegí una opción.', 'bot');
+    appendMessage('Hola, soy el asistente de Diesel Sur. Elegí cómo podemos ayudarte.', 'bot');
     showMenu(false);
     elements.toggle.hidden = false;
     // WhatsApp directo permanece disponible junto al asistente guiado.
