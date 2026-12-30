@@ -54,3 +54,7 @@ La sección Novedades incorpora gráficas ilustrativas ya creadas para Diesel Su
 ## Desel
 
 El asistente guiado de Diesel Sur se llama Desel. Su mascota 3D original está en `assets/desel-caricatura.webp` (fondo transparente). Conserva el formulario y las respuestas guiadas existentes; no emplea un servicio de IA de pago ni envía mensajes automáticamente.
+
+## Consultas funcionales
+
+Se quitó la guía en tres pasos del cuerpo de la página. El menú Consultas conduce a la tarjeta de consulta guiada de Desel. Los enlaces de WhatsApp directo abren un mensaje editable con modelo, año, motor opcional, síntoma y código de falla opcional; los enlaces de servicio mantienen su contexto. El usuario decide completar y enviar el mensaje desde WhatsApp. El formulario guiado y su vista previa se conservaron.

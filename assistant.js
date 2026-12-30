@@ -40,6 +40,7 @@
     const whatsappBase = 'https://wa.me/5493518036358';
     const mapUrl = 'https://maps.app.goo.gl/M78CHre8Fu8QemkX9';
     const messageLimit = 30;
+    const directFields = "\n\nMarca y modelo:\nAño:\nMotor (opcional):\nFalla y desde cuándo:\nCódigo de falla (opcional):";
 
     function whatsappUrl(message) {
       return whatsappBase + '?text=' + encodeURIComponent(message);
@@ -147,7 +148,7 @@
         renderChoices([
           {
             label: 'Consultar disponibilidad de turno',
-            href: whatsappUrl('Hola Diesel Sur, quisiera consultar disponibilidad y coordinar un turno.'),
+            href: whatsappUrl('Hola Diesel Sur, quisiera consultar disponibilidad y coordinar un turno.' + directFields),
             primary: true
           },
           { label: 'Preparar consulta', action: 'prepare' },
@@ -158,7 +159,7 @@
         renderChoices([
           {
             label: 'Consultar precios por WhatsApp',
-            href: whatsappUrl('Hola Diesel Sur, quisiera consultar el precio o presupuesto de un servicio.'),
+            href: whatsappUrl('Hola Diesel Sur, quisiera consultar el precio o presupuesto de un servicio.' + directFields),
             primary: true
           },
           { label: 'Preparar consulta con mis datos', action: 'prepare' },
