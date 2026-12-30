@@ -130,13 +130,13 @@
           { label: 'Volver al menú', action: 'menu' }
         ]);
       } else if (action === 'location') {
-        const locationMessage = appendMessage('Estamos en Av. Armada Argentina 1713, Córdoba Capital.', 'bot');
+        const locationMessage = appendMessage('Estamos en:', 'bot');
         const mapLink = document.createElement('a');
         mapLink.className = 'assistant-inline-link';
         mapLink.href = mapUrl;
         mapLink.target = '_blank';
         mapLink.rel = 'noopener noreferrer';
-        mapLink.textContent = 'Ver dirección en Google Maps ↗';
+        mapLink.textContent = 'Av. Armada Argentina 1713, Córdoba Capital';
         locationMessage.append(mapLink);
         renderChoices([
           { label: 'Preparar consulta', action: 'prepare', primary: true },
