@@ -46,3 +46,7 @@ Se reforzó la ubicación y especialidad, el contacto directo junto al asistente
 ## Simplificación del recorrido
 
 El sitio ahora se organiza en presentación, servicios, cómo consultar y contacto. Se eliminaron la tarjeta institucional repetida, CTA intermedio, barra de contacto repetida y preguntas frecuentes que duplicaban la información. Se mantiene un único formulario guiado en el asistente, accesible desde el botón Preparar mensaje y desde su icono. Los enlaces de servicios siguen prellenando el mensaje específico; el contacto y las imágenes ilustrativas siguen identificados. No se envían mensajes ni se reservan turnos automáticamente.
+
+## Galería de novedades
+
+La sección Novedades incorpora gráficas ilustrativas ya creadas para Diesel Sur. Las imágenes WebP de `assets/novedades/` se publican con su contenido completo y permiten abrir una vista grande. Para actualizar la galería, agregar o sustituir una figura `.news-slide` en index.html con archivo local optimizado y texto alternativo; el control de navegación detecta automáticamente el número de elementos. La reproducción automática se pausa al interactuar, salir de pantalla o activar movimiento reducido. Respeta la navegación y el footer existentes. No hay panel administrativo ni costos de hosting adicionales.
