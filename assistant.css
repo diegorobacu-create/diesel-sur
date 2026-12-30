@@ -65,3 +65,9 @@ button.assistant-choice::after{content:'›';font-size:22px;line-height:1}
   .assistant-body{padding-block:12px}
 }
 @media(prefers-reduced-motion:reduce){.assistant-toggle{transition:none}.assistant-toggle:hover{transform:none}}
+
+/* Asistente secundario, sin ocultar el contacto directo. */
+.assistant-toggle{right:190px;bottom:max(20px,env(safe-area-inset-bottom));width:54px;height:54px;min-height:54px;padding:0;justify-content:center;gap:0;box-shadow:0 5px 18px #11151b35;border-radius:50%}
+.assistant-toggle>.icon{width:26px;height:26px}
+.assistant-toggle .sr-only{display:block}
+@media(max-width:650px){.assistant-toggle{right:155px;bottom:max(15px,env(safe-area-inset-bottom));width:50px;height:50px;min-height:50px;padding:0}}

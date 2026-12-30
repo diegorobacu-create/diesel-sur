@@ -27,7 +27,7 @@ El logo se reconstruyó en curvas vectoriales a partir de la tarjeta proporciona
 
 Navegación con anclas y menú móvil. Preguntas frecuentes con controles nativos details/summary. El formulario prepara un mensaje en WhatsApp; el visitante lo revisa y envía desde WhatsApp. El sitio no almacena las consultas ni simula envío a un servidor.
 
-El botón «¿Te ayudamos?» abre un asistente guiado sin IA. Sus respuestas locales cubren servicios, ubicación con enlace directo a Maps, horarios y cómo consultar precios y turnos con el taller. Permite elegir un servicio, completar vehículo y consulta, revisar el mensaje y abrir WhatsApp para enviarlo. No reserva turnos ni envía mensajes automáticamente. Los datos quedan solo en memoria mientras la página está abierta; no utiliza cookies, almacenamiento local ni servicios de chat externos. Si JavaScript o el diálogo nativo no están disponibles, se conserva el enlace flotante a WhatsApp.
+El botón «¿Te ayudamos?» abre un asistente guiado sin IA. Sus respuestas locales cubren servicios, ubicación con enlace directo a Maps, horarios y cómo consultar precios y turnos con el taller. Permite elegir un servicio, completar vehículo y consulta, revisar el mensaje y abrir WhatsApp para enviarlo. No reserva turnos ni envía mensajes automáticamente. Los datos quedan solo en memoria mientras la página está abierta; no utiliza cookies, almacenamiento local ni servicios de chat externos. El enlace flotante a WhatsApp permanece visible también cuando el asistente está disponible.
 
 Para revisar localmente, servir esta carpeta con cualquier servidor estático. index.html, styles.css, app.js, assistant.css, assistant.js y assets/ deben conservar su estructura relativa. No hace falta instalar paquetes para publicar.
 
@@ -38,3 +38,7 @@ Revisión visual de escritorio y móvil, imágenes cargadas, navegación, formul
 El asistente se verificó a 320, 360, 390, 768 y 1440 px, en pantallas de poca altura y en horizontal. Se revisaron apertura/cierre y foco del diálogo, navegación móvil, conservación del borrador, validación, texto literal seguro, codificación de WhatsApp y alternativas sin JavaScript o sin diálogo nativo. No requiere instalar paquetes ni configurar cuentas o claves.
 
 La atención guiada aprovecha las pautas de Nexo para pedir vehículo/modelo, año, motor si se conoce, síntoma y desde cuándo ocurre. Los presupuestos dependen del trabajo y la evaluación del caso; los turnos quedan sujetos a confirmación del taller. No se trasladaron cuentas o datos demostrativos de Nexo.
+
+## Revisión 2026-12-30
+
+Se reforzó la ubicación y especialidad, el contacto directo junto al asistente, los horarios visibles, el contraste, el bloque de especialidades, los textos de referencia visibles de las imágenes, los metadatos de redes, el favicon, el sitemap y datos estructurados AutoRepair. El sitio no recopila los datos del formulario; se mantiene el flujo voluntario hacia WhatsApp. Falta incorporar fotos auténticas del taller cuando estén disponibles, y completar la verificación visual y de rendimiento en dispositivos reales.

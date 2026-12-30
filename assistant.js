@@ -254,7 +254,8 @@
     appendMessage('Hola, soy el asistente de Diesel Sur. Puedo mostrarte información del taller y ayudarte a preparar una consulta por WhatsApp. Elegí una opción.', 'bot');
     showMenu(false);
     elements.toggle.hidden = false;
-    if (fallback) fallback.hidden = true;
+    // WhatsApp directo permanece disponible junto al asistente guiado.
+    if (fallback) fallback.hidden = false;
   }
 
   if (document.readyState === 'loading') {

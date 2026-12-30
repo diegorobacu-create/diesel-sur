@@ -37,3 +37,47 @@
 }
 
 .site-footer .brand{background:transparent}
+
+/* Renovación visual 30/12: identidad existente, jerarquía y accesibilidad. */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.hero h1{font-size:clamp(44px,5.2vw,76px);letter-spacing:-.05em;line-height:1.04}
+.hero-shade{background:linear-gradient(90deg,#0c0f14f7 0%,#0c0f14d9 42%,#0c0f145c 82%,#0c0f1440)}
+.hero::after{content:"";position:absolute;left:0;bottom:0;height:5px;width:100%;background:linear-gradient(90deg,var(--yellow) 0 30%,var(--red) 30% 100%);z-index:2}
+.hero-reference{position:absolute;right:22px;bottom:19px;padding:4px 9px;background:#11151bd9;color:#fff;font-size:11px;line-height:1.35;z-index:2}
+.strip-grid{grid-template-columns:1fr 1.12fr 1.24fr}
+.strip-grid span{color:#555c68;font-size:10px}
+.strip-grid strong{font-size:15px}
+.strip-hours .strip-arrow{display:none}
+.service-card{border-radius:7px;border-top:3px solid var(--red);box-shadow:0 8px 22px #17212d0a}
+.service-body{padding-block:24px 28px}
+.service-photo>span{left:14px;top:14px;bottom:auto;font-size:10px;letter-spacing:.07em}
+.image-reference{position:absolute;right:10px;bottom:10px;padding:3px 7px;color:#fff;background:#11151be8;font-size:11px;line-height:1.4;border-radius:2px}
+.rail-photo{--photo-zoom:1.85}
+.service-body>a{min-height:46px;align-items:center}
+.brands-row span{color:#575d67}
+.about-industrial{min-height:420px;max-width:100%;padding:30px;display:flex;flex-direction:column;justify-content:center;align-self:stretch;background:linear-gradient(145deg,#16191f 0%,#272d37 100%);border-left:5px solid var(--yellow);border-radius:5px;color:#fff;box-shadow:12px 12px 0 var(--red)}
+.about-industrial::before{display:none}
+.industrial-label{display:flex;justify-content:space-between;gap:12px;color:#ffd143;font-size:12px;letter-spacing:.14em;font-weight:700}
+.industrial-label span{letter-spacing:.04em;color:#d6d9dc}
+.industrial-emblem{display:flex;align-items:center;gap:18px;margin:36px 0 25px;color:#fff}
+.industrial-emblem .icon{width:45px;height:45px;color:var(--yellow)}
+.industrial-emblem strong{font-size:clamp(26px,3vw,42px);line-height:1.04;letter-spacing:-.03em}
+.industrial-spec{display:flex;align-items:center;gap:15px;border-top:1px solid #69717d;padding:16px 0;font-size:14px}
+.industrial-spec>span{font-size:12px;color:var(--yellow);font-weight:700}
+.contact-hours{display:flex;gap:18px;padding:22px 0;border-bottom:1px solid #373b42;scroll-margin-top:130px}
+.contact-hours>.icon{color:var(--yellow);width:27px;height:27px;margin-top:4px}
+.contact-hours span{display:block;font-size:11px;letter-spacing:.10em;color:#d1d5db;font-weight:700}
+.contact-hours strong{display:block;font-size:17px;margin:4px 0}
+.contact-hours p,.contact-hours small{color:#d1d5db}
+.contact-hours p{font-size:15px}.contact-hours small{display:block;font-size:12px;margin-top:5px}
+input::placeholder,textarea::placeholder{color:#59606b}
+.form-note,.privacy-note{font-size:12px;line-height:1.6}
+.privacy-note{margin-top:5px;padding-top:13px;border-top:1px solid var(--line)}
+.footer-hours{margin:8px 0;color:#c7cdd6!important}
+.footer-grid>div>a:not(.brand){min-height:36px;display:flex;align-items:center}
+.footer-bottom{font-size:12px;flex-wrap:wrap}
+.floating-whatsapp{right:20px;bottom:max(20px,env(safe-area-inset-bottom));min-height:54px;padding:12px 18px;background:#167347;font-size:13px}
+@media(min-width:901px) and (max-width:1100px){.header-inner{gap:17px}.site-header .brand{width:195px}.navigation{gap:15px;font-size:12px}.header-contact{font-size:12px;padding-inline:12px;gap:10px}}
+@media(max-width:900px){.strip-grid{grid-template-columns:1fr 1fr}.strip-grid>a.strip-hours{display:flex!important;border-top:1px solid var(--line);grid-column:1/-1;padding:17px 0}.site-header .navigation a{min-height:44px}.hero h1{font-size:clamp(42px,7vw,64px)}}
+@media(max-width:650px){.strip-grid{grid-template-columns:1fr}.strip-grid>a.strip-hours{grid-column:auto;border-top:0;padding-block:20px}.hero-content{min-height:510px;padding-block:50px 42px}.hero h1{font-size:clamp(36px,9.4vw,57px);overflow-wrap:normal}.hero-description{font-size:16px}.hero .eyebrow{font-size:10px;letter-spacing:.04em}.hero-bottom{padding-top:40px;max-width:92%;font-size:10px}.hero-reference{bottom:12px;right:12px;font-size:10px}.hero-shade{background:linear-gradient(90deg,#0c0f14f2,#0c0f14ba 62%,#0c0f146a)}.about-industrial{min-height:0;height:auto;padding:24px;box-shadow:8px 8px 0 var(--red)}.industrial-emblem{margin:28px 0 20px}.industrial-emblem strong{font-size:32px}.footer-grid>div>a:not(.brand){min-height:44px;margin:0}.floating-whatsapp{bottom:max(15px,env(safe-area-inset-bottom));right:15px;min-height:50px;padding:11px 14px}.site-footer{padding-bottom:108px}}
+@media(max-width:359px){.hero h1{font-size:33px}.hero .eyebrow{font-size:9px}.hero-content{min-height:485px}.industrial-emblem strong{font-size:27px}}
